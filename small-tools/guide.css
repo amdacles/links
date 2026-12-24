@@ -1,0 +1,32 @@
+main.g { max-width: 640px; padding-top: 40px; }
+.g .av { width: 72px; height: 72px; }
+.g h1 { font-size: 32px; text-wrap: balance; }
+@media (max-width: 480px) { .g h1 { font-size: 26px; } }
+.g .bio { text-wrap: balance; }
+.g h2 { text-align: left; margin: 0; font-size: 22px; }
+.how { padding: 20px 20px 18px; margin-top: 28px; }
+.how ol { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
+.how li { display: flex; gap: 12px; align-items: baseline; font-size: 17px; line-height: 1.4; }
+.how li b { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; align-self: flex-start; font-size: 14px; font-weight: 600; background: var(--link); color: #fff; }
+.how p { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+.send { display: none; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 48px; margin-top: 12px; border-radius: 12px; font-size: 16px; font-weight: 500; color: var(--link); background: var(--card); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.send svg { width: 18px; height: 18px; }
+@media (hover: none) and (pointer: coarse) { .send { display: flex; } }
+.tool { margin-top: 20px; }
+.shot { display: block; aspect-ratio: 3/2; overflow: hidden; background: var(--line); border-bottom: 1px solid var(--line); }
+.shot img { width: 100%; height: 100%; object-fit: cover; }
+.body { padding: 18px 20px 20px; }
+.body .why { margin: 6px 0 0; font-size: 16px; line-height: 1.42; color: var(--muted); text-wrap: pretty; }
+.pr { margin: 14px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--bg); font-size: 15px; line-height: 1.5; text-wrap: pretty; overflow-wrap: anywhere; }
+.copy { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 50px; margin-top: 12px; border-radius: 12px; background: #0071e3; color: #fff; font-size: 17px; font-weight: 500; transition: background-color .2s ease, transform .14s var(--settle); }
+.copy:active { transform: scale(.985); }
+.copy svg { width: 18px; height: 18px; }
+.copy .ok { display: none; } .copy.on .ok { display: block; } .copy.on .cp { display: none; }
+.copy.on { background: #248a3d; }
+@media (hover: hover) { .copy:hover { background: #0077ed; } .copy.on:hover { background: #248a3d; } }
+.tip { margin: 12px 0 0; font-size: 14px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+.tested { margin: 28px auto 0; max-width: 46ch; font-size: 14px; line-height: 1.5; color: var(--muted); text-align: center; text-wrap: balance; }
+.more { display: flex; align-items: center; gap: 14px; margin-top: 24px; padding: 14px 16px 14px 14px; min-height: 64px; }
+.more .chev { color: var(--muted); }
+.more .av { margin: 0; width: 44px; height: 44px; }
+@media (prefers-reduced-motion: reduce) { .copy { transition: none; } }

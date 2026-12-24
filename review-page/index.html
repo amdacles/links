@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'none'; media-src 'none'; worker-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review Page Prompts</title>
+<meta name="description" content="The two prompts from the free review page guide.">
+<meta name="robots" content="noindex, noai, noimageai">
+<link rel="canonical" href="https://links.anthonydacles.com/review-page/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="guide.css">
+<script src="page.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<main class="g">
+<header class="hd">
+<span class="av pic"><img src="img/avatar.jpg" alt="" width="360" height="360"></span>
+<h1>Review Page Prompts</h1>
+<p class="bio">Copy one, then paste it into Claude on your computer.</p>
+</header>
+<button class="send" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5 16.6 6h-3.3v6.3h-2.6V6H7.4Z"/><path fill="currentColor" d="M8.2 9.4v2.3H6.6v8.1h10.8v-8.1h-1.6V9.4h2.1a1.8 1.8 0 0 1 1.8 1.8v9.1a1.8 1.8 0 0 1-1.8 1.8H6.1a1.8 1.8 0 0 1-1.8-1.8v-9.1a1.8 1.8 0 0 1 1.8-1.8Z"/></svg>Send This Page to Your Computer</button>
+<article class="card tool"><div class="body">
+<h2>1. Make the Page</h2>
+<p class="why">Claude gives you one HTML file. Open it in Chrome.</p>
+<p class="pr long" id="p1" tabindex="0">Build me a review page: one HTML file I open in Chrome, where I check pictures and videos and leave notes for you to fix. I am a designer, not a developer, so it must work the first time I open it.
+
+Basics
+- One single file. No install, no libraries, no internet, no account. Nothing I drop on it leaves my computer.
+- I drag images (JPG, PNG, WebP) and videos (MP4, MOV, WebM) onto the page, or click to choose them. I can add more later, and take one off the list without losing its notes.
+
+Layout
+- Left: a list of small thumbnails. Each file gets a letter (A, B, C) and shows its name, how many open notes it has, and a check mark when it is approved.
+- Middle: the file I am looking at, as large as it fits.
+- Right: the notes for this file.
+- Top: a line that counts everything, like &quot;2 of 4 approved, 3 notes open&quot;, and the &quot;Copy all notes&quot; button.
+
+Notes
+- Two tools: Pin (click a spot) and Box (drag around an area). Each one gets a number, and a small box opens where I type my note. Enter saves it, Shift + Enter makes a new line, Escape cancels.
+- I can edit a note, delete it, or mark it done. The other notes keep their numbers. Clicking a note in the list shows me its pin.
+- Pins and boxes stay on the right spot when I zoom or resize the window.
+
+Zoom
+- Buttons for zoom in, zoom out and fit. When I am zoomed in, I can move around with the scroll wheel or trackpad.
+
+Videos
+- Play and pause with a button or the space bar, and a timeline I can click. The comma and period keys move one frame back and forward.
+- Clicking the video never plays it. It pauses the video and drops a pin.
+- A note on a video remembers its time as minutes:seconds:frame (use 30 frames per second, and let me change that number). Clicking the note jumps to that frame. Pins only show at their own time.
+
+Reference
+- For each file I can add one reference picture (the real product, the brief, the last version). It shows next to my file. When I zoom in on one, the other zooms to the same spot, so I can compare details like a label.
+
+Approve
+- An Approve button for each file. If I add a new note to an approved file, it is not approved anymore.
+
+Saving
+- Save my notes and approvals in the browser, by file name. Do not save the files or the reference pictures. If I close the page and drop the same files again, my notes come back.
+
+Copy all notes
+- Copies only the open notes as plain text, in this format:
+  FILE A: poster.jpg (not approved)
+  1. pin at 42% from left, 30% from top: make the logo bigger
+  2. box from 10%, 60% to 45%, 80%: this shadow is too hard
+  FILE B: intro.mp4 (approved, no open notes)
+  FILE C: teaser.mp4 (not approved)
+  1. pin at 00:02:27, 50% from left, 40% from top: cut this earlier
+  2. box at 00:04:10, from 10%, 60% to 45%, 80%: blur this name
+- Then show a small &quot;Copied&quot; message.
+
+Look
+- Dark, quiet and simple, so my pictures stand out. Dark gray background, white text, one blue accent, 12 px round corners, the system font. Clear buttons with a visible keyboard focus.
+
+Before you give it to me, check your own work: open notes survive a reload, pins stay on their spot when I zoom, the video time is right, and the copied text matches the format above. Then give me the file and tell me in three short lines how to start.</p>
+<button class="copy" type="button" data-copy="p1"><svg class="cp" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 3h9a3 3 0 0 1 3 3v10h-2.4V6a.6.6 0 0 0-.6-.6H8Z"/><rect x="4" y="7" width="12" height="14" rx="3" fill="currentColor"/></svg><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.6 4.6L19 7.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tx" aria-live="polite">Copy Prompt</span></button>
+</div></article>
+<article class="card tool"><div class="body">
+<h2>2. Fix My Notes</h2>
+<p class="why">Send this with your copied notes to the chat that made your picture or video.</p>
+<p class="pr long" id="p2" tabindex="0">Here are my notes from my review page. Each note has the file name, the spot (percent from the left and from the top) and, for videos, the time as minutes:seconds:frame.
+
+Rules:
+1. Fix only what I noted. Keep everything else exactly as it is.
+2. If a note is not clear, ask me before you change anything.
+3. When you finish, list every note with one word, &quot;fixed&quot; or &quot;not fixed&quot;, and one short reason.
+4. Save the new version as a new file, so I can compare it with the old one.
+
+My notes:
+[paste your notes here]</p>
+<button class="copy" type="button" data-copy="p2"><svg class="cp" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 3h9a3 3 0 0 1 3 3v10h-2.4V6a.6.6 0 0 0-.6-.6H8Z"/><rect x="4" y="7" width="12" height="14" rx="3" fill="currentColor"/></svg><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.6 4.6L19 7.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tx" aria-live="polite">Copy Prompt</span></button>
+</div></article>
+<a class="pdf tap" href="review-page-guide.pdf">Open the PDF Guide</a>
+</main>
+<div class="toast" role="status"></div>
+</body>
+</html>
