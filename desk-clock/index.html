@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self'; manifest-src 'none'; connect-src 'none'; media-src 'none'; worker-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Desk Clock</title>
+<meta name="description" content="A free clock for your old tablet. Five looks, no sign-up.">
+<meta name="author" content="Anthony Dacles">
+<meta name="copyright" content="© 2027 Anthony Dacles. All rights reserved.">
+<meta name="robots" content="noai, noimageai">
+<link rel="canonical" href="https://links.anthonydacles.com/desk-clock/">
+<meta property="og:title" content="Desk Clock">
+<meta property="og:description" content="A free clock for your old tablet. Five looks, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://links.anthonydacles.com/desk-clock/">
+<meta property="og:image" content="https://links.anthonydacles.com/desk-clock/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141C3F">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Desk Clock">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="clock.css">
+<script src="clock.js" defer></script>
+</head>
+<body>
+<main id="stage" aria-hidden="true">
+<section class="look big"></section>
+<section class="look flip"></section>
+<section class="look dial"></section>
+<section class="look words"></section>
+<section class="look dots"></section>
+</main>
+<time id="sr" class="sr"></time>
+<div id="bar" role="toolbar" aria-label="Clock controls">
+<div class="thumbs">
+<button type="button" data-look="big" aria-label="Big numbers"><svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" fill="#7A2233"/><path fill="#F6F0E6" d="M16 13h7v22h-7V20h-4v-5c2.400 0 3.600-.6 4-2ZM30 21c0-5.300 3-8.300 8.500-8.300s8.500 3 8.500 8.300v6c0 5.300-3 8.300-8.500 8.300S30 32.300 30 27Zm7 7c0 1.300.5 2 1.500 2s1.500-.7 1.500-2v-8c0-1.300-.5-2-1.500-2s-1.500.7-1.500 2Z"/></svg></button>
+<button type="button" data-look="flip" aria-label="Flip clock"><svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" fill="#0D0C0B"/><rect x="9" y="12" width="21" height="24" rx="3" fill="#33302C"/><rect x="34" y="12" width="21" height="24" rx="3" fill="#33302C"/><path stroke="#0D0C0B" stroke-width="1.600" d="M9 24h46"/><path stroke="#EDE6D8" stroke-width="3" d="M19.500 17v14M44.500 17v14"/></svg></button>
+<button type="button" data-look="dial" aria-label="Dial"><svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" fill="#D9D4CA"/><g fill="none" stroke="#1B1A18" stroke-linecap="round"><circle cx="32" cy="24" r="16.500" stroke-width="2" stroke-dasharray=".01 8.640"/><path stroke-width="3" d="M32 24l-6.500-4"/><path stroke-width="2.200" d="M32 24l7-9.500"/></g><path stroke="#D9481C" stroke-width="1.400" stroke-linecap="round" d="M32 24v12"/></svg></button>
+<button type="button" data-look="words" aria-label="Words"><svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" fill="#331430"/><text x="32" y="31.500" text-anchor="middle" font-family="Caprasimo" font-size="23" fill="#FFB48A">ten</text></svg></button>
+<button type="button" data-look="dots" aria-label="Month dots"><svg viewBox="0 0 64 48" aria-hidden="true"><rect width="64" height="48" fill="#15247C"/><g stroke-linecap="round" stroke-width="5.500" fill="none" stroke-dasharray=".01 9"><path stroke="#F4F1EA" d="M14 15h37M14 24h19"/><path stroke="#FFC94D" d="M41 24h1"/><path stroke="#F4F1EA" stroke-opacity=".32" d="M50 24h1M14 33h28"/></g></svg></button>
+</div>
+<div class="sets">
+<button type="button" id="b24" aria-pressed="false">24 Hours</button>
+<button type="button" id="bsec" aria-pressed="false">Seconds</button>
+<button type="button" id="bfull" aria-pressed="false">Full Screen</button>
+</div>
+<p class="say"><span id="say" role="status"></span><a id="by" href="https://links.anthonydacles.com/" target="_blank" rel="noopener" hidden>Made by @anthony.dcls</a></p>
+</div>
+<noscript>This clock needs JavaScript to tell the time.</noscript>
+</body>
+</html>
